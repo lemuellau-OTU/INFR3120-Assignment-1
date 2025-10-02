@@ -9,7 +9,7 @@
 /* banner design */
 .banner {
     padding: 14px;
-    background: linear-gradient(left, #6C2AF5, #AC93F4);
+    background: linear-gradient(to left, #6C2AF5, #AC93F4);
     text-align: center;
 }
 

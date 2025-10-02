@@ -11,9 +11,6 @@
 
 /* banner design */
 .banner {
-  background: -moz-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
-  background: -webkit-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
-  background: -o-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
   background: linear-gradient(to right,#AC93F4 0%,#6C2AF5 100%);
   font-family: Verdana, Geneva, Arial, sans-serif;
   padding: 5px;
@@ -60,10 +57,9 @@ video {
 /* footer design */
 .footer {
   padding: 20px;
-  background: -moz-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
-  background: -webkit-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
-  background: -o-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
+  text-align: center;
   background: linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%);
+  color: white;
   margin-top: 20px;
   font-size: 17px;
 }

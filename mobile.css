@@ -6,6 +6,11 @@
     margin: 0 auto;
 }
 
+/* body design */
+body {
+    font-size: 16px;
+}
+
 /* banner design */
 .banner {
     padding: 14px;

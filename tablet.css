@@ -1,0 +1,30 @@
+/* tablet.css - tablet styles (600px to 991px) */
+
+/* page design */
+#page {
+    width: 94%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* banner design */
+.banner {
+    padding: 20px;
+    background: linear-gradient(left, #6C2AF5, #AC93F4); 
+}
+
+/* figure design */
+figure {
+    width: 180px;
+}
+
+/* photo design */
+.profile-photo {
+    width: 160px;
+}
+
+/* video design */
+video {
+    width: 100%;
+    max-width: 480px;
+}

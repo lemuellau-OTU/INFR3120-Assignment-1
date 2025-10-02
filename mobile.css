@@ -1,0 +1,38 @@
+/* mobile.css - mobile styles (max-width: 599px) */
+
+/* page design */
+#page {
+    width: 98%;
+    margin: 0 auto;
+}
+
+/* banner design */
+.banner {
+    padding: 14px;
+    background: linear-gradient(left, #6C2AF5, #AC93F4);
+    text-align: center;
+}
+
+/* article design */
+article {
+    float: none;
+    width: 100%;
+    padding: 10px;
+}
+
+/* figure design */
+figure {
+    float: none;
+    margin: 0 auto 10px;
+    width: 140px;
+}
+
+/* photo design */
+.profile-photo {
+    width: 120px;
+}
+
+/* video design */
+video {
+    width: 100%;
+}

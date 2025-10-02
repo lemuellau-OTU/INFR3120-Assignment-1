@@ -1,0 +1,69 @@
+/* desktop.css - desktop (>=992px) */
+/* fluid width up to 1200px */
+
+/* page design*/
+#page {
+  margin: 0;
+  background: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+
+/* banner design */
+.banner {
+  background: -moz-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
+  background: -webkit-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
+  background: -o-linear-gradient(left,#AC93F4 0%,#6C2AF5 100%); 
+  background: linear-gradient(to right,#AC93F4 0%,#6C2AF5 100%);
+  font-family: Verdana, Geneva, Arial, sans-serif;
+  padding: 5px;
+  margin: 5px;
+}
+
+/* article design */
+.article {
+  height: 300px;
+  padding: 20px;
+}
+
+/* figure design */
+figure {
+  float: left;
+  margin-right: 20px;
+  border: 2px solid #ddd;
+  width: 220px;
+  text-align: center;
+  background: #fff;
+}
+
+/* photo design */
+.profile-photo {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 10px auto;
+  border-radius: 6px;
+}
+
+/* project design */
+.project {margin-bottom: 18px;}
+
+/* video design */
+video {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  display: block;
+  margin-top: 10px;
+}
+
+/* footer design */
+.footer {
+  padding: 20px;
+  background: -moz-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
+  background: -webkit-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
+  background: -o-linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%); 
+  background: linear-gradient(90deg,#AC93F4 0%,#6C2AF5 100%);
+  margin-top: 20px;
+  font-size: 17px;
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+
+<!--Header with links to other html pages-->
+<head>
+  <meta charset="utf-8">
+  <title>Contact — Lemuel Lau</title>
+  <link rel="stylesheet" href="desktop.css" media="screen and (min-width: 992px)">
+  <link rel="stylesheet" href="tablet.css"  media="screen and (min-width: 600px) and (max-width: 991px)">
+  <link rel="stylesheet" href="mobile.css"  media="screen and (max-width: 599px)">
+</head>
+
+<!--header with links to other html pages-->
+<body>
+  <div id="page">
+    <header>
+      <div class="banner">
+        <h1>Contact Me</h1>
+      </div>
+      <nav>
+          <a href="index.html">Home</a> |
+          <a href="about.html">About Me</a> |
+          <a href="projects.html">Projects</a> |
+          <a href="contact.html" class="active">Contact Me</a>
+      </nav>
+    </header>
+
+    <!--article with all the forms-->
+    <main>
+      <article>
+        <h2>Get in touch</h2>
+        <!--forms with placeholder and requirement-->
+        <form id="contactForm">
+          <label for="name">Name: </label>
+          <input id="name" name="name" type="text"
+          placeholder="Enter your name" required>
+
+          <label for="email">Email: </label>
+          <input id="email" name="email" type="email"
+          placeholder="Enter your email" required>
+
+          <label for="phone">Cell No.: </label>
+          <input id="phone" name="phone" type="tel" 
+          placeholder="###-###-####" required>
+
+          <label for="comments">Comments: </label>
+          <textarea id="comments" name="comments" cols="60" rows="10"></textarea>
+        
+          <input type="submit" value="Submit">
+        </form>
+      </article>
+    </main>
+
+    <!--footer-->
+    <footer>
+      <div class="footer">
+        <address>Contact: lemuel.zakei.lau@gmail.com</a></address>
+        <p>&copy;2025 by Lemuel Lau</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

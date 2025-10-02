@@ -1,0 +1,56 @@
+<!doctype html>
+
+<!--Header with links to other html pages-->
+<head>
+  <meta charset="utf-8">
+  <title>About — Lemuel Lau</title>
+  <link rel="stylesheet" href="desktop.css" media="screen and (min-width: 992px)">
+  <link rel="stylesheet" href="tablet.css"  media="screen and (min-width: 600px) and (max-width: 991px)">
+  <link rel="stylesheet" href="mobile.css"  media="screen and (max-width: 599px)">
+</head>
+
+<body>
+  <div id="page">
+    <header>
+      <div class="banner">
+        <h1>About Me</h1>
+      </div>
+        <ul class="main-nav">
+          <a href="index.html">Home</a> |
+          <a href="about.html" class="active">About Me</a> |
+          <a href="projects.html">Projects</a> |
+          <a href="contact.html">Contact Me</a>
+      </nav>
+    </header>
+
+    <!--article with page content-->
+    <main>
+      <article>
+        <h2>Hello — I'm Lemuel</h2>
+        <p>A short intro </p>
+
+        <!--section containing a photo-->
+        <figure>
+          <img src="assets/photo.jpg" alt="Photo of Lemuel Lau" class="profile-photo">
+        </figure>
+
+        <!--section containing video-->
+        <section>
+          <h3>Introductory Video</h3>
+          <video controls poster="assets/photo.jpg">
+            <source src="assets/intro.mp4" type="video/mp4">
+          </video>
+        </section>
+      </article>
+    </main>
+
+    <!--footer-->
+    <footer>
+      <div class="footer">
+        <address>Contact: <a href="lemuel.zakei.lau@gmail.com">lemuel.zakei.lau@gmail.com</a></address>
+        <p>&copy;2025 by Lemuel Lau</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

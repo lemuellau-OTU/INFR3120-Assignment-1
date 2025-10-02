@@ -23,22 +23,10 @@ I used a palette inspired by Adobe Color:
 This is a complementary/analogous palette chosen for readability and visual contrast.
 
 ## Gradients used
-- **Angle linear-gradient**: `.footer` uses `linear-gradient(90deg)` (angled gradient).
-- **Linear-gradient**: `.banner` and some nav backgrounds use horizontal linear-gradients.
+- **Angle linear-gradient**: `.footer` uses angled gradient (90deg).
+- **Linear-gradient**: `.banner` and some nav backgrounds use linear-gradients.
 
 (See `desktop.css` and other CSS files for exact usage.)
 
 ## Form validation
-- HTML5 `required`, `type="email"`, and `pattern="^\d{10}$"` used.
-- Extra client-side validation in `js/validate.js` to provide friendly messages and block invalid submissions.
-
-## Files
-See the repository file structure for all pages and assets. Replace `assets/photo.jpg` and `assets/intro.mp4` with your personal files before publishing.
-
-## Deployment to GitHub Pages
-1. Create a public repository (e.g., `yourname.github.io` or `portfolio`).
-2. Initialize locally and commit:
-```bash
-git init
-git add .
-git commit -m "Initial commit — basic site structure"
+- HTML5 `required`, `type="email"` used.
